@@ -1,6 +1,6 @@
 # Lab 6 - Simple Robot Sensing and Movement
 
-# By: Amelia Bolin, James Nichols and Thomas Ruggles
+# By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
 Lab 2 focuses on the build of a line-sensor robot that moves along a line using light sensors on the bottom of the body, two motors that power two wheels, and an arduino board. There are many other parts to the build in order for the robot to function successfully. Proper assembly is crucial to the performance of any motorized machine, even if the action requested of it is automated. Below are the assemble procedures for the robot, as well as the soldering portion of the build.
 # Materials
