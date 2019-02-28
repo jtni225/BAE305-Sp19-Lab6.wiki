@@ -10,6 +10,11 @@
 # Test Equipment
 
 # Test Procedures
+The following procedures were followed for this lab.
+1. The Digital Multimeter was used to measure the voltage across each of the light sensors when they were subjected to ambient lights, a flashlight, and being covered. The resulting voltages were then recorded.
+2. The Digital Multimeter was then used to measure the voltage across each of the light sensors as they were placed over the white tiles and the black electrical tape. The resulting voltages were then recorded.
+3. The following code was then written in Arduino in order to read the input signal from each light sensor and print the voltages across each sensor in the serial monitor.
+4. The above code was then updated to print "X:" before the voltage in the serial monitor if the sensor was over the black electrical tape and print "O:" if the sensor was over the tile. This was accomplished utilizing the voltages found from the multimeter measurements. The voltage across each sensor was higher when over the dark colored electrical tape than the light colored tile. Therefore, a threshold voltage was determined, 4.5V, and if a higher voltage was read the robot can determine it is over the electrical tape.
 ```
 void setup() {
   // initialize serial communication at 9600 bits per second:
@@ -23,8 +28,8 @@ void loop() {
   // read the analog input from the right sensor on pin A5:
   float RightsensorValue = analogRead(A5);
 
-  // if the left sensor voltage is greater than 3.5V
-  if (LeftsensorValue * 5 / 1024.0 >= 3.5)
+  // if the left sensor voltage is greater than 4.5V
+  if (LeftsensorValue * 5 / 1024.0 >= 4.5)
   {
     Serial.print("X: ");   // then print "X: "
   }
@@ -38,8 +43,8 @@ void loop() {
 
   Serial.print("V\t");    // print "V" and a tab
 
-  // if the right sensor voltage is greater than 3.5V:
-  if (RightsensorValue * 5 / 1024.0 >= 3.5)
+  // if the right sensor voltage is greater than 4.5V:
+  if (RightsensorValue * 5 / 1024.0 >= 4.5)
   { 
     Serial.print("X: ");  // then print "X: "
   }
