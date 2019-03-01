@@ -111,6 +111,41 @@ void loop() {
   digitalWrite(7, HIGH);
 }
 ```
+```
+void setup() {
+  pinMode(2, OUTPUT);
+  pinMode(3, OUTPUT);
+  pinMode(5, OUTPUT);
+  pinMode(6, OUTPUT);
+  pinMode(7, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(3, HIGH);
+  analogWrite(5, 100);
+  analogWrite(6, 100);
+  float LeftsensorValue = analogRead(A4);
+  float RightsensorValue = analogRead(A5);
+  Serial.print(LeftsensorValue * 5 / 1024.0);
+  Serial.println(RightsensorValue * 5 / 1024.0);
+  if (LeftsensorValue * 5 / 1024.0 >= 4.5)
+  {
+    digitalWrite(2, LOW);
+  }
+  else
+  {
+    digitalWrite(2, HIGH);
+  }
+  if (RightsensorValue * 5 / 1024.0 >= 4.5)
+  {
+    digitalWrite(7, LOW);
+  }
+  else
+  {
+    digitalWrite(7, HIGH);
+  }
+}
+```
 # Test Results
 
 # Discussion
