@@ -233,4 +233,4 @@ void loop() {
 # Test Results
 
 # Discussion
-One important consideration when doing this lab was the speed of the robot. If the robot moved too slow, it would get caught on the floor or the wheels would slip. If it moved too fast, the turns were out of control and the robot veered off path very quickly. We ran test trials to determine an appropriate speed at which to complete the lab exercises. 
+Determining our threshold voltage for the sensors was the first important decision of this lab. Voltage outputs for each sensor were measured separately. We determined 4.5V to be an appropriate value to differentiate between the white floor and black tape. Another important consideration when doing this lab was the speed of the robot. If the robot moved too slow, it would get caught on the floor or the wheels would slip. If it moved too fast, the turns were out of control and the robot veered off path very quickly. We ran test trials to determine an appropriate speed at which to complete the lab exercises. 
