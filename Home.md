@@ -2,7 +2,7 @@
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-This lab required us to apply basic circuit knowledge and coding skills to control our robot. After __ the sensors, we programmed our robot to drive a variety of different paths at three different speeds. We demonstrated our robot's ability to move forward, backwards, turn, and change speed. 
+This lab required us to apply basic circuit knowledge and coding skills to control our robot. After calibrating the sensors, we programmed our robot to drive a variety of different paths at three different speeds. We demonstrated our robot's ability to move forward, backwards, turn, and change speed. 
 # Materials
 
 # Assembly Procedures
@@ -157,3 +157,4 @@ void loop() {
 # Test Results
 
 # Discussion
+One important consideration when doing this lab was the speed of the robot. If the robot moved too slow, it would get caught on the floor or the wheels would slip. If it moved too fast, the turns were out of control and the robot veered off path very quickly. We ran test trials to determine an appropriate speed at which to complete the lab exercises. 
