@@ -113,6 +113,35 @@ void loop() {
 ```
 6. It was then determined how long it would take the robot to travel ten feet at each of the three speeds above and the results were recorded.
 7. A program was then created in Arduino to have the robot drive in a square.
+```
+void setup() {
+  // set pins 2, 3, 5, 6, and 7 as outputs:
+  pinMode(2, OUTPUT);
+  pinMode(3, OUTPUT);
+  pinMode(5, OUTPUT);
+  pinMode(6, OUTPUT);
+  pinMode(7, OUTPUT);
+}
+
+void loop() {
+  // turn on standby of H-bridge allowing it to function:
+  digitalWrite(3, HIGH);
+  // adjusts PWM on pin 5 to set speed of driver motor:
+  analogWrite(5, 127);
+  // adjusts PWM on pin 6 to set speed of passenger motor:
+  analogWrite(6, 127);
+  // set pin 2 high to set driver motor forward:
+  digitalWrite(2, HIGH);
+  // set pin 7 high to set passenger motor forward:
+  digitalWrite(7, HIGH);
+  // pause loop allowing motors to run for 2 seconds:
+  delay(2000);
+  // set pin 7 low to stop passenger motor from moving forward:
+  digitalWrite(7, LOW);
+  // pause loop allowing robot to turn for 1.25 seconds:
+  delay(1250)
+}
+```
 8. Using the results from determining how long it would take the robot to move ten feet a program was written to have the robot move forward ten feet and then reverse back ten feet. This was accomplished by setting both motors to move forward at the same speed for a set amount of time, 8 seconds, stop, reverse for the same amount of time, stop and loop back through. The code created is shown below.
 ```
 void setup() {
