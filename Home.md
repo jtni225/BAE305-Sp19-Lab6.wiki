@@ -159,6 +159,7 @@ void loop() {
   delay(1000);
 }
 ```
+9. Finally, a program was created to the the robot stop when it drives over a piece of electrical tape. This was accomplished by having both motors move forward at the same speed and when the light sensor voltage reading was above the threshold that indicated the robot was over a piece of electrical tape, 4.5V, the corresponding motor would stop. So if the driver light sensor was reading higher than 4.5V the driver motor would stop moving forward. The  code created is shown below.
 ```
 void setup() {
   // set pins 2, 3, 5, 6, and 7 as outputs:
