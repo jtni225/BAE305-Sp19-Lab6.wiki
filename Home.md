@@ -115,6 +115,51 @@ void loop() {
 7. 
 ```
 void setup() {
+  // set pins 2-8 as outputs:
+  pinMode(2, OUTPUT);
+  pinMode(3, OUTPUT);
+  pinMode(4, OUTPUT);
+  pinMode(5, OUTPUT);
+  pinMode(6, OUTPUT);
+  pinMode(7, OUTPUT);
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  // turn on standby of H-bridge allowing it to function:
+  digitalWrite(3, HIGH);
+  // adjusts PWM on pin 5 to set speed of driver motor:
+  analogWrite(5, 191);
+  // adjusts PWM on pin 6 to set speed of passenger motor:
+  analogWrite(6, 191);
+  // read voltage across both light sensors
+  float LeftsensorValue = analogRead(A4);
+  float RightsensorValue = analogRead(A5);
+
+  // set both driver and passenger motors to move forward:
+  digitalWrite(7, LOW);
+  digitalWrite(2, LOW);
+  // pause loop allowing motors to run for 8 seconds:
+  delay(8000);
+  // set both driver and passenger motors to stop moving forward:
+  digitalWrite(7, LOW);
+  digitalWrite(2, LOW);
+  // pause loop allowing motors to rest for 1 second:
+  delay(1000);
+  // set both driver and passenger motors to reverse:
+  digitalWrite(8, HIGH);
+  digitalWrite(4, HIGH);
+  // pause loop allowing motors to run for 8 seconds:
+  delay(8000);
+  // set both driver and passenger motors to stop reversing:
+  digitalWrite(8, LOW);
+  digitalWrite(4, LOW);
+  // pause loop allowing motors to rest for 1 second:
+  delay(1000);
+}
+```
+```
+void setup() {
   // set pins 2, 3, 5, 6, and 7 as outputs:
   pinMode(2, OUTPUT);
   pinMode(3, OUTPUT);
