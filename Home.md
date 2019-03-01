@@ -84,6 +84,29 @@ void loop() {
   delay(1000);  // delay in between reads for stability, 1 second
 }
 ```
+```
+void setup() {
+  // set pins 2, 3, 4, 5, 6, and 7 as outputs:
+  pinMode(2, OUTPUT);
+  pinMode(3, OUTPUT);
+  pinMode(5, OUTPUT);
+  pinMode(6, OUTPUT);
+  pinMode(7, OUTPUT);
+}
+
+void loop() {
+  // turn on standby of H-bridge allowing it to function:
+  digitalWrite(3, HIGH);
+  // adjusts PWM on pin 5 to set speed of driver motor:
+  analogWrite(5, 127);
+  // adjusts PWM on pin 6 to set speed of passenger motor:
+  analogWrite(6, 127);
+  // set pin 2 high to set driver motor forward:
+  digitalWrite(2, HIGH);
+  // set pin 7 high to set passenger motor forward:
+  digitalWrite(7, HIGH);
+}
+```
 # Test Results
 
 # Discussion
