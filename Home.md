@@ -112,7 +112,7 @@ void loop() {
 }
 ```
 6. It was then determined how long it would take the robot to travel ten feet at each of the three speeds above and the results were recorded.
-7. A program was then created in Arduino to have the robot drive in a square.
+7. A program was then created in Arduino to have the robot drive in a square. This was accomplished by having both motors move forward at the same speed for a set time, 2 seconds, then have the right motor stop and the left motor to keep running for long enough to have the robot turn right ninety degrees, about 1.25 seconds. The code created is shown below.
 ```
 void setup() {
   // set pins 2, 3, 5, 6, and 7 as outputs:
