@@ -8,7 +8,7 @@ This lab required us to apply basic circuit knowledge and coding skills to contr
 * Arduino
 * Black Tape
 # Assembly Procedures
-The assembly of this lab is almost identical to Lab 5. The goal is to use arduino to program the robot to follow a curved line of black tape, turn around, and repeat it. This required writing an arduino code to read values from the sensors and steer the robot based on the values and uploading it to the robot. The code is outlined in the Test Procedure section.    
+The assembly of this lab is almost identical to Lab 5. The goal is to use arduino to program the robot to follow a curved line of black tape, turn around, and start following the line again. This required writing an arduino code to read values from the sensors and steer the robot based on the values and uploading it to the robot. The code is outlined in the Test Procedure section.    
 # Test Equipment
 * Black Tape
 * Light Sensors
