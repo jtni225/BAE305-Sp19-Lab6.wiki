@@ -112,7 +112,8 @@ void loop() {
 }
 ```
 6. It was then determined how long it would take the robot to travel ten feet at each of the three speeds above and the results were recorded.
-7. 
+7. A program was then created in Arduino to have the robot drive in a square.
+8. Using the results from determining how long it would take the robot to move ten feet a program was written to have the robot move forward ten feet and then reverse back ten feet. This was accomplished by setting both motors to move forward at the same speed for a set amount of time, 8 seconds, stop, reverse for the same amount of time, stop and loop back through. The code created is shown below.
 ```
 void setup() {
   // set pins 2-8 as outputs:
