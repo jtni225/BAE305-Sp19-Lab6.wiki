@@ -4,11 +4,14 @@
 # Summary
 This lab required us to apply basic circuit knowledge and coding skills to control our robot. After calibrating the sensors, we programmed our robot to drive a variety of different paths at three different speeds. We demonstrated our robot's ability to move forward, backwards, turn, and change speed. 
 # Materials
-
+* Lab Robot (Same setup as previous labs)
+* Arduino
+* Black Tape
 # Assembly Procedures
-
+The assembly of the lab is almost identical to Lab 5. The goal is to use arduino to program the robot to follow a curved line of black tape, turn around, and repeat it. This required writing an arduino code to read values from the sensors and steer the robot based on the values and uploading it to the robot. The code is outlined in the Test Procedure section.    
 # Test Equipment
-
+* Black Tape
+* Light Sensors
 # Test Procedures
 The following procedures were followed for this lab.
 1. The Digital Multimeter was used to measure the voltage across each of the light sensors when they were subjected to ambient lights, a flashlight, and being covered. The resulting voltages were then recorded.
