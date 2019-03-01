@@ -90,7 +90,7 @@ void loop() {
 * High: PWM = 255
 ```
 void setup() {
-  // set pins 2, 3, 4, 5, 6, and 7 as outputs:
+  // set pins 2, 3, 5, 6, and 7 as outputs:
   pinMode(2, OUTPUT);
   pinMode(3, OUTPUT);
   pinMode(5, OUTPUT);
@@ -113,6 +113,7 @@ void loop() {
 ```
 ```
 void setup() {
+  // set pins 2, 3, 5, 6, and 7 as outputs:
   pinMode(2, OUTPUT);
   pinMode(3, OUTPUT);
   pinMode(5, OUTPUT);
@@ -121,28 +122,33 @@ void setup() {
 }
 
 void loop() {
+  // turn on standby of H-bridge allowing it to function:
   digitalWrite(3, HIGH);
+  // adjusts PWM on pin 5 to set speed of driver motor:
   analogWrite(5, 100);
+  // adjusts PWM on pin 6 to set speed of passenger motor:
   analogWrite(6, 100);
+  // read voltage across both light sensors
   float LeftsensorValue = analogRead(A4);
   float RightsensorValue = analogRead(A5);
-  Serial.print(LeftsensorValue * 5 / 1024.0);
-  Serial.println(RightsensorValue * 5 / 1024.0);
+
+  // if driver sensor voltage is greater then the threshold voltage, 4.5V
   if (LeftsensorValue * 5 / 1024.0 >= 4.5)
   {
-    digitalWrite(2, LOW);
+    digitalWrite(2, LOW); // stop the driver motor
   }
   else
   {
-    digitalWrite(2, HIGH);
+    digitalWrite(2, HIGH);  // if not turn on the driver motor
   }
+  // if passenger sensor voltage is greater then the threshold voltage, 4.5V
   if (RightsensorValue * 5 / 1024.0 >= 4.5)
   {
-    digitalWrite(7, LOW);
+    digitalWrite(7, LOW); // stop the passenger motor
   }
   else
   {
-    digitalWrite(7, HIGH);
+    digitalWrite(7, HIGH);  // if not turn on the passenger motor
   }
 }
 ```
