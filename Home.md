@@ -111,6 +111,8 @@ void loop() {
   digitalWrite(7, HIGH);
 }
 ```
+6. It was then determined how long it would take the robot to travel ten feet at each of the three speeds above and the results were recorded.
+7. 
 ```
 void setup() {
   // set pins 2, 3, 5, 6, and 7 as outputs:
