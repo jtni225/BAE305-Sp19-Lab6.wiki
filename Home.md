@@ -2,7 +2,7 @@
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-
+This lab required us to apply basic circuit knowledge and coding skills to control our robot. After __ the sensors, we programmed our robot to drive a variety of different paths at three different speeds. We demonstrated our robot's ability to move forward, backwards, turn, and change speed. 
 # Materials
 
 # Assembly Procedures
