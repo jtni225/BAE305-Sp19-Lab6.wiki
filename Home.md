@@ -84,6 +84,10 @@ void loop() {
   delay(1000);  // delay in between reads for stability, 1 second
 }
 ```
+5. The following code was then created to drive the motors allowing to robot to move forward at a constant speed. This speed was adjusted by increasing and decreasing the PWM output to each motor. The robot was then tested at three varying speeds:
+* Low: PWM = 127
+* Medium: PWM = 191
+* High: PWM = 255
 ```
 void setup() {
   // set pins 2, 3, 4, 5, 6, and 7 as outputs:
